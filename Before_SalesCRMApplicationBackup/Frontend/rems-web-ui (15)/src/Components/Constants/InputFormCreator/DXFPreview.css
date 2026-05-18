@@ -1,0 +1,94 @@
+.dxf-modal-overlay {
+  background: rgba(0, 0, 0, 0.5);
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.dxf-modal {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  text-align: center;
+  width: 85%;
+  max-width: 900px;
+  position: relative;
+}
+
+.dxf-modal canvas {
+  display: block;
+  margin: 0 auto;
+  border: 1px solid #ccc;
+}
+
+.close-btn {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  color: white;
+  border: none;
+  padding: 0px;
+  margin: 0px;
+  cursor: pointer;
+  font-size: 16px;
+  border-radius: 50%;
+}
+
+/* DXF Thumbnail */
+.dxf-thumbnail {
+  border: 1px solid #ccc;
+  width: 150px;
+  height: 150px;
+  margin: 20px auto;
+  cursor: pointer;
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+/* DXF Modal */
+.dxf-modal {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 700px;
+  height: 600px;
+
+
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.dxf-modal-overlay {
+  background-color: rgba(0, 0, 0, 0.7);
+}
+
+/* Close Button */
+.close-btn {
+  display: block;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+/* DXF Full Preview Image */
+.dxf-modal-image {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 600px;
+  margin: auto;
+  border: 1px solid #ccc;
+}
+
+.dxf-modal h3 {
+  font-size: 18px;
+  font-weight: 600;
+}

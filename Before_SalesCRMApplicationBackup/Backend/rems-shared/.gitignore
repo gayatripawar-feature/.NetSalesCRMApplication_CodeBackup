@@ -1,0 +1,66 @@
+## Ignore build results
+bin/
+obj/
+out/
+
+
+## User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.cache
+*.log
+
+
+## VS Code settings
+.vscode/
+.vs/
+
+## NuGet packages
+*.nupkg
+packages/
+*.snupkg
+
+## Entity Framework
+Migrations/
+
+## Logs and temp
+*.log
+*.tmp
+
+
+# Build output
+*.dbmdl
+*.dacpac
+*.pdb
+*.dll
+*.exe
+
+# SQL Server project artifacts
+*.sqlproj.user
+*.sqlproj.vspscc
+*.sqlproj.suo
+*.jfm
+
+
+# Visual Studio folders
+.vs/
+bin/
+obj/
+Debug/
+Release/
+
+
+# Backup and temp files
+*.bak
+*.tmp
+*.~*
+
+# Rider / JetBrains
+.idea/
+*.sln.iml
+
+# Misc
+Thumbs.db
+*.DS_Store

@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Artemis.RealEstate.Inventory.Api/Artemis.RealEstate.Inventory.Api.csproj" />
+  <Project Path="Artemis.RealEstate.Inventory.Domain/Artemis.RealEstate.Inventory.Domain.csproj" />
+  <Project Path="Artemis.RealEstate.Inventory.Infrastructure/Artemis.RealEstate.Inventory.Infrastructure.csproj" />
+</Solution>

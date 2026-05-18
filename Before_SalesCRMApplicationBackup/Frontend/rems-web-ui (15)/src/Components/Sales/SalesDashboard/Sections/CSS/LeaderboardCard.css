@@ -1,0 +1,22 @@
+.rank-card {
+    padding: 20px;
+    border-radius: 16px;
+    background: linear-gradient(135deg, #6366F1, #8B5CF6);
+    color: #fff;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    text-align: center;
+    transform: scale(1.05);
+}
+
+.rank-heading h3 {
+    margin-bottom: 10px;
+}
+
+.data-heading h1 {
+    font-size: 40px;
+    margin: 0px; 
+}
+
+.data-booking p {
+    margin-top: 10px;
+}

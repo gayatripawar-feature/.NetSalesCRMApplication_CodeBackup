@@ -1,0 +1,18 @@
+.sharespace-tabs {
+  display: flex;
+  gap: 16px;
+  flex-direction: column; /* mobile default */
+}
+
+.sharespace-btn {
+  width: 100%; /* mobile default */
+}
+
+@media (min-width: 768px) {
+  .sharespace-tabs {
+    flex-direction: row;
+  }
+  .sharespace-btn {
+    width: auto;
+  }
+}

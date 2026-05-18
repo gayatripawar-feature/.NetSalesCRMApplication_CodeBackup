@@ -1,0 +1,6 @@
+@Artemis.RealEstate.Security.Service_HostAddress = http://localhost:5288
+
+GET {{Artemis.RealEstate.Security.Service_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

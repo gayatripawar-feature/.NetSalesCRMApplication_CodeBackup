@@ -1,0 +1,6 @@
+.dashboard-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr; /* equal width */
+  gap: 20px;
+  margin-top: 20px;
+}

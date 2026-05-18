@@ -1,0 +1,10 @@
+﻿CREATE TABLE [Inventory].[APFBanks]
+(
+[Id] INT NOT NULL IDENTITY(1,1) PRIMARY KEY,
+[Name] VARCHAR(500) NOT NULL,
+[Branch] VARCHAR(500) NOT NULL,
+[IFSCCode] VARCHAR(500) NOT NULL,
+[Address] VARCHAR(500) NOT NULL, 
+[IsActive] BIT NULL,        
+[LastUpdatedDate] DATETIME NOT NULL DEFAULT CONVERT(datetimeoffset, GETDATE()) AT TIME ZONE 'India Standard Time'
+);

@@ -1,0 +1,5 @@
+﻿CREATE TABLE [Sales].[DocumentType]
+(
+    [Id] BIGINT NOT NULL IDENTITY(1,1) PRIMARY KEY,
+    [DocumentName] VARCHAR(100) NOT NULL UNIQUE
+);

@@ -1,0 +1,5 @@
+﻿CREATE TABLE [Sales].[AlloteeType]
+(
+	[Id] INT NOT NULL PRIMARY KEY IDENTITY(1,1),
+	TypeName VARCHAR(50) NOT NULL
+)

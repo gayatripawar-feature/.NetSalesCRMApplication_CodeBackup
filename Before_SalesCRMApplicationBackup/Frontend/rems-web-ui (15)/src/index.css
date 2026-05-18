@@ -1,0 +1,463 @@
+html,
+body {
+    height: 100%;
+    overflow: hidden;
+}
+
+.sidebar {
+    flex: 0 0 250px;
+}
+
+.app {
+    display: flex;
+    height: 100vh;
+}
+
+.sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    width: 250px;
+    background: '£800020';
+    overflow-y: auto;
+}
+
+.sidebar.closed {
+    width: 50px;
+}
+
+.hamburger-btn {
+    background: none;
+    border: none;
+    color: white;
+    font-size: 30px;
+    padding: 10px;
+    cursor: pointer;
+}
+
+.main-content {
+    padding: 20px;
+    height: 100vh;
+    overflow-y: auto;
+}
+
+.main-content.collapsed {
+    margin-left: 50px;
+}
+
+.main-content.expanded {
+    margin-left: 200px;
+}
+
+.table-wrapper {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    table-layout: auto;
+    border-collapse: collapse;
+}
+
+th,
+td {
+    padding: 8px 12px;
+    text-align: left;
+    border: 1px solid #ddd;
+}
+
+.button-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+
+.right-buttons {
+    display: flex;
+    gap: 10px;
+}
+
+.profile {
+    width: 30px;
+    height: 30px;
+}
+
+.visit-table td {
+    font-size: 12px;
+    padding: 8px;
+    text-align: left;
+    width: 33.33%;
+}
+
+.label-cell {
+    font-weight: normal;
+    padding-right: 15px;
+}
+
+.value-cell {
+    min-width: 150px;
+}
+
+.square-day {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 50px;
+    width: 60px;
+    background-color: #5ab7f9;
+    border: 1px solid #ddd;
+    border-radius: 25px;
+}
+
+.square-day:hover {
+    background-color: #e0e0e0;
+}
+
+
+.square-block {
+    width: 70px;
+    height: 70px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #f8f9fa;
+    box-shadow: 2px 4px 8px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+    font-size: 1.2rem;
+    font-weight: bold;
+    transition: 0.2s ease-in-out;
+}
+
+.square-block:hover {
+    background-color: #e0e0e0;
+    transform: scale(1.05);
+}
+
+.calendar-grid {
+    max-width: 700px;
+    margin-left: 0;
+}
+
+.hover-shadow {
+    transition: all 0.3s ease;
+}
+
+.hover-shadow:hover {
+    box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.1);
+    transform: scale(1.05);
+}
+
+.card-header {
+    font-size: 1.1rem;
+}
+
+.card-body {
+    padding: 1.25rem;
+}
+
+.wing-header {
+    background: linear-gradient(to right, #ff7e5f, #feb47b);
+    color: #fff;
+    font-size: 1.25rem;
+    font-weight: bold;
+    border-radius: 8px;
+    margin-bottom: 1.5rem;
+}
+
+.hover-shadow {
+    transition: all 0.3s ease;
+}
+
+.hover-shadow:hover {
+    box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.1);
+    transform: scale(1.05);
+}
+
+.card-header {
+    font-size: 1.1rem;
+}
+
+.card-body {
+    padding: 1.25rem;
+}
+
+
+.card-column {
+    flex: 0 0 20%;
+    max-width: 20%;
+}
+
+
+.display-content {
+    display: block !important;
+    position: relative;
+    background: white;
+    padding: 20px;
+    width: 100%;
+}
+
+
+.successToast {
+    background-color: #fff;
+
+    font-weight: bold;
+    border-radius: 8px;
+    border-left: 6px solid #7C1034;
+    padding: 12px 16px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.successToastProgress {
+    background: #FFFFFF;
+}
+
+
+/*  Add responsiveness for smaller screen sizes */
+@media (max-width: 1200px) {
+    .card-column {
+        flex: 0 0 25%;
+        max-width: 25%;
+    }
+}
+
+@media (max-width: 768px) {
+    .card-column {
+        flex: 0 0 50%;
+        max-width: 50%;
+    }
+}
+
+@media (max-width: 576px) {
+    .card-column {
+        flex: 0 0 100%;
+        max-width: 100%;
+    }
+}
+
+
+
+.visit-style {
+    border: 1px solid black;
+    padding: 10px;
+}
+
+.visit-style td {
+    padding: 10px 15px;
+    font-size: 38px;
+}
+
+.visitpdftable {
+    padding-top: 20px;
+}
+
+.custom-file-input-bootstrap::file-selector-button {
+    background-color: white;
+    color: #212529;
+    border: 1px solid #ced4da;
+    padding: 6px 12px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.custom-file-input-bootstrap::file-selector-button:hover {
+    background-color: #f8f9fa;
+}
+
+
+.ag-theme-alpine {
+    height: auto;
+    width: 100%;
+}
+
+
+.ag-paging-panel select {
+    pointer-events: none;
+    opacity: 0;
+}
+
+
+
+/* .ag-theme-alpine .ag-header-cell {
+    background-color: #3621a9;
+    color: rgb(249, 244, 244);
+    font-weight: bold;
+} */
+
+
+.tabs-container {
+    width: 100%;
+    justify-content: flex-start;
+    align-items: flex-start;
+    gap: 50px;
+    display: inline-flex;
+    padding: 16px;
+    padding-bottom: 0;
+    border-bottom: 2px #f0f2f7 solid;
+    margin-bottom: 5px;
+
+    .tabs {
+        color: #353941;
+        font-size: 13px;
+        font-family: Open Sans;
+        font-weight: 600;
+        letter-spacing: 0.39px;
+        word-wrap: break-word;
+        height: 30px;
+    }
+
+    .tabs-clicked {
+        color: #353941;
+        font-size: 13px;
+        font-family: Open Sans;
+        font-weight: 600;
+        letter-spacing: 0.39px;
+        word-wrap: break-word;
+        border-bottom: 2px black solid;
+        height: 30px;
+    }
+}
+
+
+.dialog-title .header {
+    background-color: #7C1034;
+    color: #fff;
+    padding: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-right: 8px;
+}
+
+.dialog-close-btn {
+    color: #fff;
+}
+
+.dialog-close-btn svg {
+    color: #fff;
+}
+
+.dialog-close-btn:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+.dialog-actions {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    /* equal to pb: 2 and gap: 2 */
+    padding-bottom: 16px;
+}
+
+.dialog-content {
+    margin-top: 3;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 3;
+    overflow: visible;
+
+}
+
+.dialog-title {
+    background-color: #7C1034;
+    color: #fff;
+    padding: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-right: 8px;
+}
+
+.container my-2 {
+    padding: 20px;
+}
+
+#bankerDiv {
+    justify-content: space-between;
+    width: 100%;
+}
+
+#tabSection {
+    display: flex;
+    align-items: center;
+    background-color: #7C1034;
+    padding: 8px;
+    border-radius: 20px;
+    margin: 5px;
+    cursor: pointer;
+    transition: width 0.3s ease, background 0.3s ease;
+    width: 170px;
+    min-width: 50px;
+    overflow: hidden;
+    white-space: nowrap;
+    font-size: 14px;
+    justify-content: center;
+    text-transform: none;
+    position: relative;
+    box-shadow: inset 2px 2px 2px 0px rgba(255, 255, 255, 0.5), 7px 7px 20px 0px rgba(0, 0, 0, 0.1), 4px 4px 5px 0px rgba(0, 0, 0, 0.1);
+}
+
+#btn-group {
+    display: flex;
+    gap: 10;
+    margin-top: 16;
+}
+
+#header-div {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 8;
+}
+
+.sp-h6 {
+    font-size: 16px;
+    margin-bottom: 15px;
+}
+
+#p-1fw-bold {
+    color: white;
+    margin-left: 5px;
+    font-size: 14px;
+}
+
+/* Follow up Header style */
+.followup-history-container {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    max-height: 320px;
+    overflow-y: auto;
+}
+
+.followup-history-item {
+    border: 1px solid #e0e0e0;
+    border-radius: 6px;
+    padding: 8px;
+}
+
+/*  Tables Constant height */
+.grid-wrapper {
+    height: 520px;
+}
+
+/* Shows the icons in one line in Action column */
+.action-cell {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+}
+
+/* Tabs Layout */
+.tabs-desktop {
+  flex-direction: row;
+}
+
+.tabs-mobile {
+  flex-direction: column;
+}

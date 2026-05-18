@@ -1,0 +1,53 @@
+.card-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 20px;
+}
+
+
+.card {
+  flex: 1 1 160px;
+}
+
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+/* Different colors */
+.card.hot, .card.warm, .card.cold, .card.lost, .card.undefined {
+  background-color: white;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Text styling */
+.card h3 {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.card p {
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.card-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  justify-content: center;
+}
+
+.icon {
+  width: 20px;
+  height: 20px;
+  margin-bottom: 7px;
+}
+
+/* Color match */
+.icon.hot { color: #ef4444; }
+.icon.warm { color: #f59e0b; }
+.icon.cold { color: #3b82f6; }
+.icon.lost { color: red; }
+.icon.undefined { color: grey; }

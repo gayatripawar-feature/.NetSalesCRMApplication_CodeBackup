@@ -1,0 +1,297 @@
+.calendar-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1.5rem;
+    background-color: #7C1034;
+    color: #fff;
+    padding: 1rem 1.5rem;
+    border-radius: 0.375rem;
+    font-family: "Segoe UI", sans-serif;
+}
+
+.calendar-header span.h3 {
+    color: #fff;
+    font-weight: 600;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.calendar-header button {
+    background-color: #fff;
+    color: #7C1034;
+    border: 1px solid #7C1034;
+    font-weight: 600;
+    padding: 4px 10px;
+    border-radius: 4px;
+}
+
+.calendar-header button.btn-dark {
+    background-color: #7C1034;
+    color: #fff;
+    border: 1px solid #7C1034;
+}
+
+/* Week Header */
+.calendar-week-header {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    margin-bottom: 5px;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+.calendar-week-day {
+    text-align: center;
+    font-weight: 600;
+    font-size: 13px;
+    padding: 8px 0;
+    background: #f5f5f5;
+    /* color: #333; */
+    color: #7C1034;
+    border-radius: 14px;
+}
+
+/* Calendar Days */
+.calendar-day:hover {
+    border-color: #7C1034;
+}
+
+/* Square blocks for Calendar */
+.square-block {
+    width: 100%;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Schedule Button */
+.schedule_btn {
+    background-color: #7C1034;
+    color: #fff;
+    font-weight: 600;
+    padding: 6px 12px;
+    border-radius: 4px;
+    border: none;
+    cursor: pointer;
+}
+
+/* Events Panel */
+.events-panel {
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    padding: 15px;
+    box-shadow: none;
+    font-family: "Segoe UI", sans-serif;
+}
+
+.events-panel h4 {
+    display: flex;
+    align-items: center;
+    color: #7C1034;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.events-panel ul {
+    list-style: none;
+    padding-left: 0;
+    margin-bottom: 10px;
+}
+
+.events-panel li {
+    padding: 6px 10px;
+    border-bottom: 1px solid #eee;
+    font-size: 14px;
+}
+
+.events-panel li:last-child {
+    border-bottom: none;
+}
+
+.btn-link {
+    color: #7C1034;
+    text-decoration: underline;
+    font-size: 18px;
+    padding: 0;
+}
+
+.btn-link:hover {
+    text-decoration: underline;
+}
+
+/* Week row - 7 equal blocks */
+.week-row {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 30px;
+    margin-bottom: 15px;
+}
+
+/* Each day */
+.calendar-day {
+    border: 1px solid #e0e0e0;
+    border-radius: 6px;
+    background: #fff;
+    aspect-ratio: 1;
+    /* makes square */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: border 0.2s, background 0.2s;
+    font-weight: 500;
+
+}
+
+.calendar-day.selected {
+    background-color: #7C1034;
+    color: #fff;
+    font-weight: 700;
+}
+
+.calendar-header {
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+/* Header row */
+.events-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    flex-wrap: wrap;
+
+}
+
+/* Title */
+.events-title {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-weight: 700;
+    color: #7C1034;
+}
+
+/* Show more */
+.show-more-btn {
+    background: none;
+    border: none;
+    color: #50020e;
+    font-size: 14px;
+    cursor: pointer;
+    white-space: nowrap;
+    /* prevents breaking */
+    padding: 0;
+    text-decoration: underline;
+}
+
+
+.calendar-left {
+    flex: 0 0 65%;
+}
+
+.calendar-right {
+    flex: 0 0 35%;
+    padding-left: 15px;
+}
+
+
+@media (max-width: 768px) {
+    .week-row {
+        gap: 2px;
+    }
+
+    .calendar-container {
+        flex-direction: column;
+    }
+
+    .calendar-day {
+        width: auto;
+        aspect-ratio: 1;
+    }
+
+    .calendar-week-header {
+        gap: 4px;
+    }
+
+    .calendar-week-day {
+        font-size: 11px;
+        padding: 6px 0;
+    }
+
+    .calendar-wrapper {
+        padding: 0 6px;
+        width: 100%;
+    }
+
+    .calendar-header {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        padding: 0.75rem;
+    }
+
+    /* Month / Year title */
+    .calendar-header span.h3 {
+        order: 1;
+        font-size: 16px;
+        margin-bottom: 6px;
+    }
+
+    /* Prev / Today / Next */
+    .calendar-header .nav-controls {
+        order: 2;
+        display: flex;
+        justify-content: center;
+        gap: 6px;
+        width: 100%;
+    }
+
+    /* Today / Week / Month buttons */
+    .calendar-header .view-controls {
+        order: 3;
+        display: flex;
+        justify-content: center;
+        gap: 6px;
+        width: 100%;
+    }
+
+    .calendar-header button {
+        padding: 4px 8px;
+        font-size: 12px;
+    }
+
+    .events-panel .d-flex.justify-content-between {
+        flex-direction: column;
+        align-items: center;
+        gap: 4px;
+    }
+
+    .events-panel .show-more-btn {
+        width: auto;
+        white-space: normal;
+        text-align: center;
+    }
+}
+
+
+/* Meeting form styles */
+.meeting-form-fields .app-form-container-item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 12px;
+}
+
+.meeting-form-fields .app-form-container-item .formLbl {
+    flex: 0 0 90px;
+    font-weight: 500;
+}
+
+.meeting-form-fields .app-form-container-item .withValidation {
+    flex: 1;
+}

@@ -1,0 +1,53 @@
+.kpi-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.kpi-card {
+  background: #10b981;
+  padding: 16px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.kpi-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.12);
+}
+
+.kpi-title {
+  font-size: 14px;
+  color: #6b7280;
+  margin-bottom: 8px;
+  font-weight: 500;
+}
+
+.kpi-value {
+  font-size: 22px;
+  font-weight: 700;
+  color: #111827;
+}
+
+/* Optional color variations */
+.kpi-card.leads {
+  background-color:  #3b82f6;  
+}
+
+.kpi-card.bookings {
+  background-color: #10b981;
+}
+
+.kpi-card.visits {
+  background-color: #f59e0b;
+}
+
+.kpi-card.lost {
+  background-color: #ef4444;
+}
+
+.kpi-title , .kpi-value {
+  color: white;
+}

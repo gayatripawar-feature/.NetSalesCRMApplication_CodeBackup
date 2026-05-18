@@ -1,0 +1,757 @@
+/* Global disabled styles for all input, select, and textarea fields */
+input:disabled,
+select:disabled,
+textarea:disabled {
+  background: #F1F5F7 !important;
+  color: #777373 !important;
+  opacity: 1;
+  cursor: not-allowed;
+}
+
+.app-form-container {
+  padding: 1em;
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.app-form-container-item {
+  font-family: "Open Sans", sans-serif;
+  font-style: normal;
+  font-weight: 600;
+  font-size: 14px;
+  line-height: 19px;
+  letter-spacing: 0.42px;
+  color: #000000;
+  width: 100%;
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: 1em;
+  display: flex;
+}
+
+.formLbl {
+  margin-top: 8px;
+}
+
+.requiredTxt {
+  margin-left: 2px;
+  margin-top: -1px;
+  color: #d8000c;
+  font-size: 12px;
+  position: relative;
+  top: -2px;
+}
+
+.formswitchLbl {
+  margin-top: 5px;
+}
+
+.app-form-container-item>div {
+  min-width: 10em;
+}
+
+.form-item-datepicker {
+  min-width: fit-content !important;
+}
+
+.lang-es .app-form-container-item>div {
+  min-width: 19em;
+}
+
+.lang-pl .app-form-container-item>div {
+  min-width: 21em;
+}
+
+.app-form-action-container {
+  display: flex;
+}
+
+.checkboxlabel {
+  float: left;
+  width: 141px;
+  margin-top: 3px;
+  font-family: "Open Sans", sans-serif;
+  font-style: normal;
+  font-weight: 600;
+  font-size: 14px;
+  line-height: 19px;
+  letter-spacing: 0.42px;
+  color: #000000;
+}
+
+.checkboxItem {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 10px;
+  width: 100%; 
+  justify-content: flex-start;
+  white-space: nowrap;
+}
+
+.checkboxItem label {
+  line-height: 16px;
+  font-size: 13px;
+  font-family: "Open Sans", sans-serif;
+  font-style: normal;
+  font-weight: 400;
+  letter-spacing: 0.39px;
+}
+
+.checkboxItem input[type="checkbox"] {
+  width: 1.02em;
+  height: 1.02em;
+  margin-top: 3px;
+  margin-right: 5px;
+  background-color: #1fa249;
+  border: 0px !important;
+}
+
+.checkboxItem input[type="checkbox"]::before {
+  box-shadow: inset 1em 1em #fff;
+  background-color: #fff !important;
+}
+
+.withValidation {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.withValidation textarea {
+  max-width: 509px;
+  border-radius: 5px;
+  font-family: "Open Sans", sans-serif;
+  border-color: #c4c4c4;
+  padding: 8px;
+}
+
+.withValidationdropdown {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+
+}
+
+.report-scheduler .withValidationdropdown {
+  min-width: unset !important
+}
+
+.react-switch-bg svg {
+  display: none;
+}
+
+.withValidation p.errorMsg,
+.withValidationdropdown p.errorMsg {
+  color: #d8000c;
+  font-size: 11px;
+  margin-top: 4px;
+  margin-bottom: 0px;
+}
+
+/* Generic error message style for elements outside .withValidation */
+.errorMsg {
+  color: #d8000c;
+  font-size: 11px;
+  margin-top: 4px;
+  margin-bottom: 0px;
+}
+
+.react-tel-input .form-control {
+  width: 100%;
+}
+
+button:disabled,
+button[disabled] {
+  opacity: 0.5;
+}
+
+.withValidationcheckbox {
+  margin-left: 140px;
+  margin-bottom: 10px;
+}
+
+.withValidationcheckbox p.errorMsg {
+  font-weight: 600;
+  color: #d8000c;
+  font-size: 11px;
+  margin-top: 4px;
+  margin-bottom: 0px;
+}
+
+.coordinates-input {
+  display: flex;
+}
+
+.mapInput:last-child {
+  margin-left: 10px;
+}
+
+.mapInput .app-input {
+  width: 145px !important;
+}
+
+.mapInput label {
+  display: flex;
+  font-size: 13px;
+  margin-top: 5px;
+  margin-bottom: 0px;
+  font-weight: 400;
+  font-style: italic;
+}
+
+.domainInput {
+  display: flex;
+}
+
+.domainInput label {
+  display: flex;
+  font-size: 13px;
+  margin-top: 10px;
+  margin-bottom: 0px;
+  margin-left: 5px;
+  font-weight: 400;
+}
+
+.mapError {
+  display: flex;
+  justify-content: space-between;
+}
+
+.mapError label {
+  display: flex;
+  flex: 1;
+  color: #d8000c;
+}
+
+.mapError label:last-child {
+  padding-left: 20px;
+}
+
+.pwd {
+  position: relative;
+  cursor: pointer;
+}
+
+.pwdBg {
+  position: absolute;
+  right: 10px;
+  top: 4px;
+}
+
+.pwdBg button {
+  -webkit-appearance: none;
+  cursor: pointer;
+  appearance: none;
+  border: none;
+  background-color: transparent;
+  font-family: "Open Sans", sans-serif;
+  font-style: normal;
+  display: inline-block;
+  font-size: 11px;
+  margin-top: 3px;
+  color: #7C1034;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.newpwdBg {
+  background-color: #f1f5f7;
+  max-width: 510px;
+  border-radius: 4px;
+  padding-left: 20px;
+  padding-top: 20px;
+  padding-bottom: 15px;
+  margin-bottom: 10px;
+  position: relative;
+}
+
+.newpwdBg h4 {
+  color: #353941;
+  font-size: 14px;
+  font-weight: 700;
+  margin-top: 0px;
+}
+
+.toggleClose {
+  -webkit-appearance: none;
+  cursor: pointer;
+  appearance: none;
+  border: none;
+  background-color: transparent;
+  position: absolute;
+  top: 15px;
+  right: 10px;
+}
+
+.newpwdfield {
+  display: flex;
+  margin-bottom: 15px;
+}
+
+.newpwdfield .formLbl {
+  font-size: 14px;
+  min-width: 190px;
+}
+
+.newpwdfield .withValidation p {
+  font-weight: 600;
+}
+
+.workflow-button {
+  font-family: "Open Sans", sans-serif;
+  font-size: 13.5px;
+  font-weight: 600;
+  line-height: 19px;
+  letter-spacing: 0.36px;
+  text-align: left;
+  color: #a1a1aa !important;
+}
+
+.input-class {
+  font-family: "Open Sans", sans-serif;
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 25px;
+  letter-spacing: 0.36000001430511475px;
+  text-align: left;
+  color: #777373;
+  padding: 9px 10px 9px 10px;
+  outline: none;
+  border: 0.5px solid #979797;
+  border-radius: 5px;
+  font-weight: 400;
+}
+
+.resize {
+  resize: none;
+}
+
+.input-class::-webkit-scrollbar {
+  width: 5px;
+}
+
+.input-class::-webkit-scrollbar-track {
+  border-radius: 5px;
+  box-shadow: inset 0 0 6px rgba(0, 0, 0, 0.3);
+}
+
+.input-class::-webkit-scrollbar-thumb {
+  border-radius: 5px;
+  background-color: darkgrey;
+}
+
+.container-button {
+  max-width: 515px;
+  width: 100%;
+  display: flex;
+  height: 34px;
+  padding: 4px 0px 4px 10px;
+  justify-content: space-between;
+  align-items: center;
+  border-radius: 4px;
+  border: 0.5px solid #c4c4c4;
+  background: var(--material-theme-white, #fff);
+  color: var(--Font-Primary, #343a40);
+  font-family: "Open Sans", sans-serif;
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: normal;
+  letter-spacing: 0.36px;
+  text-wrap: nowrap;
+  outline: none;
+}
+
+.container-button.disabled {
+  background: #F1F5F7;
+  border: 0.5px solid #E0E0E0;
+  color: #777373;
+  cursor: not-allowed;
+}
+
+.container-button.disabled .workflow-button {
+  color: #777373;
+  font-weight: 600;
+}
+
+.workflow-button.disabled {
+  color: #777373;
+  font-weight: 600;
+}
+
+.icon-container {
+  width: 38px;
+  text-align: center;
+  height: 31.5px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.version-container {
+  width: 100%;
+  height: 34px;
+  padding: 0 0 0 10px;
+  border-radius: 5px;
+  background: #F1F5F7;
+  display: flex;
+  align-items: center;
+  font-family: "Open Sans", sans-serif;
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: normal;
+  letter-spacing: 0.36px;
+  text-wrap: nowrap;
+  border: 0.5px solid #c4c4c4;
+}
+
+.version-container input[type="file"] {
+  color: transparent;
+  width: 0;
+  height: 0px;
+}
+
+.withValidation .app-input,
+.withValidation .version-container,
+.withValidation .container-button:not(.disabled) {
+  font-family: "Open Sans", sans-serif;
+  font-size: 15px;
+  font-weight: 600;
+  color: #000000 !important;
+
+}
+
+.withValidation .workflow-button {
+  color: #777373 !important;
+
+}
+
+.withValidation .app-input[disabled],
+.withValidation textarea[disabled],
+.withValidation .container-button.disabled,
+.withValidation .workflow-button.disabled,
+.withValidation .version-container,
+.withValidation .react-select__control--is-disabled {
+  background: #F1F5F7 !important;
+  color: #777373 !important;
+  cursor: not-allowed !important;
+  opacity: 0.5;
+  font-family: "Open Sans", sans-serif;
+}
+
+.withValidation .workflow-button.disabled {
+  font-size: 16px;
+  opacity: 1;
+}
+
+.withValidation .react-select__control--is-disabled .react-select__single-value {
+  color: #777373 !important;
+  font-weight: 400 !important;
+}
+
+.withValidation .css-3iigni-container {
+  font-family: "Open Sans", sans-serif;
+  font-size: 15px;
+  font-weight: 600;
+  color: #777373 !important;
+  opacity: 0.5;
+  border: 0.5px solid #c4c4c4;
+  border-radius: 5px;
+}
+
+.custom-file-input {
+  background-color: #007bff;
+  color: #fff;
+  padding: 10px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+  opacity: 0;
+}
+
+.file-input-container {
+  position: relative;
+  display: inline-block;
+  top: 0;
+  width: auto;
+  margin-left: 8px;
+}
+
+.file-input-label {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(37, 84, 162, 0.36);
+  border-radius: 5px;
+  cursor: pointer;
+  padding: 13px 15px;
+  display: flex;
+  align-items: center;
+  height: 30px;
+  justify-content: center;
+  color: #fff;
+  font-size: 13px;
+}
+
+.workflowSteps.addworkflowComponent {
+  width: 1150px;
+  margin-top: 50px;
+  border-top: 2px solid #F0F2F7;
+}
+
+.bptemplatedisabled {
+  pointer-events: none;
+}
+
+.bptemplatedisabled .container-button {
+  background-color: #f2f2f2;
+  border: 0.5px solid #e1e1e1;
+}
+
+.bptemplatedisabled .container-button .icon-container {
+  border-left: 0.5px solid #e1e1e1;
+}
+
+.fileupload .dropFilesBg {
+  width: 100%;
+  justify-content: flex-start;
+  padding-left: 20px;
+  max-width: 300px;
+  margin-top: 0px;
+  border: 2px dashed #7C1034;
+  background-color: #F3F9FF;
+}
+
+.fileupload .dropFilesBg label {
+  display: flex;
+  flex-direction: column;
+}
+
+.fileupload .dropFilesBg label u {
+  text-decoration: none;
+  background-color: #7C1034;
+  padding: 9px 30px;
+  color: #fff;
+  font-size: 13px;
+  border-radius: 5px;
+  max-width: 109px;
+  display: flex;
+  cursor: pointer;
+}
+
+.fileupload .dropFilesBg label .dragTxt {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.fileupload .dropFilesBg label .subTxt {
+  font-size: 12px;
+  font-weight: 400;
+  display: flex;
+  margin-bottom: 20px;
+}
+
+.filenameBg {
+  width: 100%;
+  padding-right: 20px;
+}
+
+.uploaded-file {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.delete-file-btn {
+  background: transparent;
+  border: none;
+  appearance: none;
+  position: relative;
+}
+
+.uploaded-file {
+  display: flex;
+  flex-direction: column;
+}
+
+.css-13cymwt-control,
+.css-t3ipsp-control {
+  max-height: 100px !important;
+  overflow-y: auto;
+}
+
+@media screen and (max-width: 1024px) {
+
+  .responsive-form .app-form-container-item {
+    flex-direction: column !important;
+  }
+
+  .responsive-form .formLbl {
+    margin-bottom: 5px !important;
+  }
+
+  .responsive-form .withValidation p.errorMsg,
+  .responsive-form .withValidationdropdown p.errorMsg,
+  .responsive-form .withValidationcheckbox p.errorMsg {
+    font-size: 10px !important;
+    margin-top: 3px !important;
+  }
+
+
+  .responsive-form .app-input,
+  .responsive-form .container-button,
+  .responsive-form .version-container {
+    width: 100% !important;
+    min-width: 0 !important;
+  }
+
+
+  .responsive-form .checkboxlabel,
+  .responsive-form .withValidationcheckbox {
+    margin-left: 0 !important;
+  }
+
+
+  .responsive-form .mapInput .app-input,
+  .responsive-form .domainInput {
+    width: 100% !important;
+    margin-left: 0 !important;
+  }
+
+  .responsive-form .container-button {
+    flex-direction: column !important;
+    align-items: flex-start !important;
+  }
+
+
+  .responsive-form .icon-container {
+    width: 100% !important;
+    justify-content: flex-start !important;
+    margin-top: 5px;
+  }
+
+
+  .responsive-form .file-input-container {
+    position: relative !important;
+    top: 0 !important;
+    width: 100% !important;
+  }
+
+  .responsive-form .file-input-label {
+    width: 100% !important;
+    padding: 10px !important;
+    font-size: 12px !important;
+  }
+}
+
+
+@media screen and (max-width: 767px) {
+  .responsive-form .app-form-container {
+    padding: 0.5em !important;
+  }
+
+  .responsive-form .app-form-container-item {
+    margin-bottom: 0.8em !important;
+  }
+
+  .responsive-form .formLbl {
+    font-size: 13px !important;
+    margin-bottom: 3px !important;
+  }
+
+  .responsive-form .app-input,
+  .responsive-form .container-button,
+  .responsive-form .version-container {
+    font-size: 14px !important;
+  }
+
+  .responsive-form .checkboxlabel,
+  .responsive-form .withValidationcheckbox {
+    font-size: 12px !important;
+  }
+
+  .responsive-form .icon-container {
+    margin-top: 5px !important;
+  }
+
+  .responsive-form .file-input-label {
+    font-size: 11px !important;
+    padding: 8px !important;
+  }
+
+
+}
+
+@media (max-width: 768px) {
+  .app-form-container-item.half-width {
+    width: 100%;
+    margin-right: 0;
+  }
+
+  .responsive-form .app-form-container {
+    flex-direction: column !important;
+  }
+
+  .responsive-form .app-form-container-item,
+  .responsive-form .app-form-container-item.half-width {
+    width: 100% !important;
+    margin-right: 0 !important;
+  }
+}
+
+/* Explicit datepicker override */
+.form-item-datepicker {
+  margin-bottom: 0px !important;
+}
+
+.form-item-datepicker .formLbl {
+  width: fit-content;
+}
+
+/* Clear enabled-field styling */
+.withValidation .app-input,
+.withValidation .version-container,
+.withValidation .container-button:not(.disabled) {
+  color: #000000 !important;
+
+}
+
+.file-choose-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+
+
+.form-item-datepicker .formLbl {
+  min-width: fit-content !important;
+  width: fit-content;
+  margin-right: 8px;
+}
+
+.half-width {
+  width: 52%;
+}
+
+/* Half-width form items */
+.app-form-container-item.half-width {
+  width: 49%;
+  margin-right: 1%;
+}
+
+.app-form-container-item.half-width:nth-child(2n) {
+  margin-right: 0;
+}
+
+.file-hidden-input {
+  display: none;
+}

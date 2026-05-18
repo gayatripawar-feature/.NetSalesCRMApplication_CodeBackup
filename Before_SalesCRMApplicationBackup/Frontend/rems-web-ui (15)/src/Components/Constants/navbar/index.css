@@ -1,0 +1,59 @@
+.inline-filters-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: nowrap;
+    width: 100%;
+}
+
+.display-row {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+}
+
+.input-form-horizontal .app-form-container {
+    display: flex !important;
+    flex-direction: row !important;
+    /* force horizontal */
+    align-items: center !important;
+    gap: 8px !important;
+    flex-wrap: nowrap !important;
+    /* prevent line break */
+}
+
+.input-form-horizontal .app-form-field {
+    display: flex !important;
+    align-items: center !important;
+    gap: 4px !important;
+}
+
+.input-form-horizontal label {
+    white-space: nowrap !important;
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+
+.input-form-horizontal input {
+    height: 32px !important;
+    width: 130px !important;
+    padding: 4px 8px !important;
+    box-sizing: border-box !important;
+}
+
+.input-form-horizontal {
+  display: flex;
+  align-items: center;
+  flex-wrap: nowrap;
+}
+.inline-filters-container .app-secondary{
+    width: max-content;
+}
+
+.right-controls {
+    display: flex;
+    align-items: center;
+    /* gap: 20em; */
+    flex-wrap: nowrap;
+}

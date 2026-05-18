@@ -1,0 +1,38 @@
+## Ignore build results
+bin/
+obj/
+out/
+
+
+## User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+## VS Code settings
+.vscode/
+.vs/
+
+## NuGet packages
+*.nupkg
+packages/
+*.snupkg
+
+## Entity Framework
+Migrations/
+
+## Logs and temp
+*.log
+*.tmp
+
+## Rider and JetBrains
+.idea/
+*.sln.iml
+
+## Others
+*.DS_Store
+Thumbs.db
+
+# Ignore production secrets
+appsettings.Production.json

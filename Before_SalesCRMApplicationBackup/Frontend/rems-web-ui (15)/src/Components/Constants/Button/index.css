@@ -1,0 +1,38 @@
+.app-button{
+    /* width: 100%; */
+    width:"auto";
+    height: 42px;
+    border-radius: 5px;
+    font-family: "Open Sans", sans-serif;
+    font-style: normal;
+    font-weight: 600;
+    font-size: 13px;
+    line-height: 18px;
+    text-align: center;
+    letter-spacing: 0.24px;
+    cursor: pointer;
+    max-width: 237px;
+    margin: 0.5em;
+}
+
+.lang-es .app-button { max-width: 300px; }
+.lang-pl .app-button { max-width: 300px; }
+.app-primary{
+    color:#353941;
+    background: #fff;
+    border: 1px solid #D6DDEA;
+}
+
+.app-secondary{
+    color:#fff;
+    background: #7C1034;
+    border: 1px solid #D6DDEA;
+}
+
+.app-secondary:hover { background: #DA2545; border: 1px solid #179EDA; }
+
+.app-button-1{
+    background: #DA2545;
+    color: #FFFFFF;
+    border: 1px solid #DA2545;
+}

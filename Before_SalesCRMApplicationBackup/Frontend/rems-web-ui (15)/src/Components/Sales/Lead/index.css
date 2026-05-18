@@ -1,0 +1,137 @@
+.tabs-container {
+  width: 100%;
+  display: flex;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 20px !important;
+  padding: 16px;
+  padding-bottom: 0;
+  border-bottom: 2px #f0f2f7 solid;
+  margin-bottom: 5px;
+}
+
+.tabs-container .tabs {
+  color: #353941;
+  font-size: 13px;
+  font-family: "Open Sans", sans-serif;
+  font-weight: 200;
+  letter-spacing: 0.39px;
+  word-wrap: break-word;
+  height: 30px;
+  cursor: pointer;
+  border-bottom: 2px solid transparent;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  padding: 5px 12px;
+
+}
+
+.tabs-container .tabs-clicked {
+  color: #7C1034;
+  font-size: 13px;
+  font-family: "Open Sans", sans-serif;
+  font-weight: 600;
+  letter-spacing: 0.39px;
+  word-wrap: break-word;
+  border-bottom: 2px #7C1034 solid;
+  height: 30px;
+}
+
+/* Smooth hover transition */
+.tabs-container .tabs,
+.tabs-container .tabs-clicked {
+  transition: color 150ms ease, border-color 150ms ease, font-weight 150ms ease;
+}
+
+/* Hover state: highlight and bolder text */
+.tabs-container .tabs:hover,
+.tabs-container .tabs:focus-visible {
+  color: #7C1034;
+  font-weight: 600;
+}
+
+/* Optional: clicked tab hover keeps bold, no color jump */
+.tabs-container .tabs-clicked:hover,
+.tabs-container .tabs-clicked:focus-visible {
+  color: #7C1034;
+  font-weight: 700;
+}
+
+
+.content-container {
+  margin-top: 8px;
+}
+
+/* Hidden file input  */
+.hidden-file-input {
+  display: none;
+}
+
+/*  Download icon  */
+.download-icon {
+  cursor: pointer;
+  margin-left: 10px;
+  font-size: 24px;
+  color: #7C1034;
+}
+
+.tab-icon {
+  padding: 0 !important;
+  margin-right: 8px;
+  font-size: 24px;
+
+}
+
+.tab-label {
+  font-weight: 600;
+}
+
+.table-header {
+
+  background: #7C1034;
+  border: 1px solid #ede3e3ff;
+  padding: 8px;
+  color: white;
+  text-align: center;
+
+}
+
+.preview-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.preview-table td {
+  border: 1px solid #ede3e3ff;
+  padding: 8px;
+  text-align: center;
+}
+
+
+/*  Button Group  */
+.lead-button-group {
+  display: flex;
+  gap: 10px;
+}
+
+.lead-button-desktop {
+  flex-direction: row;
+  width: auto;
+}
+
+.lead-button-mobile {
+  flex-direction: column;
+  width: 100%;
+}
+
+.full-width-btn {
+  width: 100%;
+}
+
+/*  Duplicate Modal Item  */
+.duplicate-lead-item {
+  margin-bottom: 10px;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}

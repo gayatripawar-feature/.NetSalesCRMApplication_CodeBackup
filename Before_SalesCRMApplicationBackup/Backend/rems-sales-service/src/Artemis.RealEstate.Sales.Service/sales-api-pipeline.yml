@@ -1,0 +1,73 @@
+trigger:
+  branches:
+    include:
+      - main
+
+pool:
+  vmImage: 'windows-latest'
+
+variables:
+  buildConfiguration: 'Release'
+  # Update these values
+  azureSubscription: 'sc-artemis-devbox-inc'
+  appServiceName: 'app-rems-sales-service-sandbox-inc'
+  webAppPackage: '$(Build.ArtifactStagingDirectory)/**/*.zip'
+
+stages:
+# -------------------
+# Build Stage
+# -------------------
+- stage: Build
+  displayName: "Build React App"
+  jobs:
+  - job: BuildJob
+    steps:
+    # Restore dependencies
+    - task: DotNetCoreCLI@2
+      displayName: 'Restore NuGet packages'
+      inputs:
+        command: 'restore'
+        projects: '**/*.csproj'
+
+    # Build the project
+    - task: DotNetCoreCLI@2
+      displayName: 'Build project'
+      inputs:
+        command: 'build'
+        projects: '**/*.csproj'
+        arguments: '--configuration $(buildConfiguration)'
+
+    # Publish the project
+    - task: DotNetCoreCLI@2
+      displayName: 'Publish project'
+      inputs:
+        command: 'publish'
+        publishWebProjects: true
+        arguments: '--configuration $(buildConfiguration) --output $(Build.ArtifactStagingDirectory)'
+        zipAfterPublish: true
+
+    # Publish artifacts (optional but recommended)
+    - task: PublishBuildArtifacts@1
+      displayName: 'Publish Artifact'
+      inputs:
+        PathtoPublish: '$(Build.ArtifactStagingDirectory)'
+        ArtifactName: 'drop'
+
+# --------------------
+# Deploy to Dev
+# --------------------
+- stage: Deploy_Dev
+  displayName: "Deploy to Dev Environment"
+  dependsOn: Build
+  jobs:
+  - job: DeployDev
+    steps:
+    - download: current
+      artifact: drop
+      # Deploy to Azure App Service
+    - task: AzureWebApp@1
+      displayName: 'Deploy to Azure App Service'
+      inputs:
+        azureSubscription: $(azureSubscription)
+        appName: $(appServiceName)
+        package: '$(Pipeline.Workspace)/drop/Artemis.RealEstate.Sales.Api.zip'

@@ -1,0 +1,15 @@
+﻿
+namespace Artemis.RealEstate.Sales.Application.DTOs.Leads
+{
+    public class CreateLeadDTO
+    {
+        public string Name { get; set; }
+        public long Phone { get; set; }
+        public string Email { get; set; }
+        public string Address { get; set; }
+        public string Interest { get; set; }
+        public string Source { get; set; }
+        public string SourceDetails { get; set; }
+        public string UpdatedBy { get; set; }
+    }
+}

@@ -1,0 +1,54 @@
+/* .icon-button {
+    color: #fff;
+} */
+
+.custom-dialog-paper {
+  height: 600px;
+  max-height: auto;
+  width: auto;
+}
+
+/* Dialog title container */
+.dialog-title {
+  position: relative;
+  font-weight: 600;
+  font-size: 1.25rem;
+  padding-right: 48px; /* space for close icon */
+}
+
+/* Close button inside title */
+/* .dialog-title .MuiIconButton-root {
+  position: relative;
+  right: 12px;
+  top: 12px;
+} */
+
+/* Dialog content area */
+.dialog-content {
+  padding: 20px 24px;
+  overflow-y: auto;
+}
+
+/* Dialog actions footer */
+.dialog-actions {
+  padding: 16px 24px;
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+}
+
+/* Optional: make buttons minimum width consistent */
+.dialog-actions button {
+  min-width: 100px;
+}
+
+/* Optional: responsive tweak */
+@media (max-width: 600px) {
+  .dialog-content {
+    padding: 16px;
+  }
+
+  .dialog-actions {
+    padding: 12px 16px;
+  }
+}

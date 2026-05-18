@@ -1,0 +1,30 @@
+.d-flex flex-column flex-md-row align-items-start align-items-md-center mb-1 {
+    width: 100%;
+}
+
+.tabs-container mb-2 {
+    display: flex; 
+    gap: 8;
+    flex-wrap: wrap;
+}
+
+#fileDownload {
+    color: #7C1034;
+    size: 24;
+}
+
+#bookingContainer {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+}
+
+.d-flex gap-2 {
+    flex-direction: row;
+    width: auto;
+}
+
+#newBooking, .navbarDiv {
+    width: auto;
+}

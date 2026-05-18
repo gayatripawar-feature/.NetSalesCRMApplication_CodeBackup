@@ -1,0 +1,61 @@
+/*  global icons styles */
+
+.icon-group {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+}
+
+.icon-circle {
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    cursor: pointer;
+    margin-top: 5px;
+}
+
+/* Variants */
+
+.icon-primary {
+    background-color: #7C1034;
+}
+
+.icon-primary:hover {
+    background-color: #5a0825;
+}
+
+.icon-approve {
+    background-color: #4CAF50;
+}
+
+.icon-reject {
+    background-color: #F44336;
+}
+
+.icon-pending {
+    background-color: #FFC107;
+}
+
+/* Triangle inside pending */
+
+.triangle-icon {
+    width: 0;
+    height: 0;
+    border-left: 6px solid transparent;
+    border-right: 6px solid transparent;
+    border-bottom: 10px solid #fff;
+}
+
+/* Fix MUI IconButton extra padding */
+
+.icon-circle.MuiIconButton-root {
+    padding: 0;
+}
+
+.icon-success{
+    background-color: #5a0825;
+}

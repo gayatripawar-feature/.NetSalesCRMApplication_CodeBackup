@@ -1,0 +1,125 @@
+erDiagram
+
+    USERS ||--o{ LEADS : manage_leads
+    USERS ||--o{ SALES_ENGAGEMENT : assign_salesperson
+    LEADS ||--o{ SALES_ENGAGEMENT : has
+    LEADS ||--o{ ENQUIRIES : converts_to
+    ENQUIRIES ||--o{ SALES_ENGAGEMENT : has
+    ENQUIRIES ||--o{ BOOKING : converts_to
+    BOOKING ||--o{ CUSTOMER : contains
+    BOOKING ||--|{ PROPERTY : contains
+    BOOKING ||--|{ ALLOTEE : contains
+    CHANNEL_PARTNER ||--o{ LEADS : generates
+    ENQUIRIES ||--o{ PROPERTY : shows_interest
+    
+    USERS {
+        string id
+        string name
+        string email
+    }
+    CUSTOMER {
+        string id
+        string first_name
+        string last_name
+        string dateofbirth
+        string occupation
+        string pan_no
+        int aadhar_no
+        int phone
+        int alternate_no
+        int whatsapp
+        string email
+        string address
+        string allotee_type
+        bool is_active
+    }
+    BOOKING {
+        int id
+        int enquiry_id
+        date booking_date
+        int phone
+        int whatsapp
+        int property_id
+        int total_aggreement_value
+        int booking_amount
+        int stamp_duty
+        int registration_fee
+        int gst_fee
+        string remarks
+        string status
+    }
+    ALLOTEE{
+        int id,
+        int booking_id,
+        int customer_id,
+        string allotee_type
+    }
+    LEADS {
+        int id
+        string name
+        string email
+        int phone
+        int whatsapp
+        string source
+        string interest
+        string lead_type
+        string status
+    }
+    ENQUIRIES {
+        int id
+        string name
+        int phone
+        int whatsapp
+        string email
+        string name
+        string address
+        string occupation
+        string company
+        string source
+        string interest
+        string budget
+        string intended_purchase_period
+        datetime last_site_visit
+        string remarks
+        string status
+        string added_by
+        datetime added_on
+    }
+    PROPERTY {
+        int id
+        string name
+        int floor
+        string wing
+        string flat_no
+        string type
+        int sold_rate
+        int carpet_area
+        int enclosed_balcony_area
+        int open_balcony_area
+        int terrace_area
+        string parking
+    }
+    SALES_ENGAGEMENT {
+        int id
+        id assigned_to
+        datetime assigned_on
+        int assigned_by
+        id lead_id-or-enquiry_id
+        string type
+        date next_followup
+        string remarks
+    }
+    CHANNEL_PARTNER {
+        int id
+        string firm_name
+        string exec_name
+        string designation
+        int phone
+        string website
+        string email
+        string postal_address
+        int pincode
+        string location
+        string city
+        string zone
+    }
